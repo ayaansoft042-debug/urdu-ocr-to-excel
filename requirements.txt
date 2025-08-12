@@ -1,0 +1,8 @@
+streamlit
+pytesseract
+Pillow
+pandas
+pdf2image
+opencv-python-headless
+requests
+xlsxwriter
